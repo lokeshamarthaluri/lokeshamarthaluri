@@ -1,6 +1,12 @@
 name: Update GitHub Contribution Activity Graph
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_activity_graph.py"
+      - ".github/workflows/activity-graph.yml"
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
