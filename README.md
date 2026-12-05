@@ -1,55 +1,21 @@
-# Lokesh Amarthaluri
+# 💫 About Me:
+<!-- Header banner --><br><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=170&section=header&text=Lokesh%20Amarthaluri&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Software%20Engineering%20%7C%20Applied%20AI%2FML%20%7C%20Backend&descAlignY=60&descSize=16" alt="Lokesh Amarthaluri banner" /><br><br><div align="center"><br><br><a href="https://github.com/lokeshamarthaluri/Agent-ops"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1400&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+AI-powered+backend+systems;Python+%7C+FastAPI+%7C+Flask+%7C+LangGraph;Open+to+Software+%2F+AI%2FML+internships" alt="Typing animation" /></a><br><br>[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lokesh-amarthaluri-388419310)<br>[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lokeshamarthaluri)<br>![Status](https://img.shields.io/badge/Open%20to-Internships-2ea043?style=for-the-badge)<br><br></div><br><br>---<br><br>## 👋 Hi, I'm Lokesh<br><br>Third-year B.Tech student (**CSE – AI & Data Science**, Vishnu Institute of Technology, Bhimavaram). I build Python backends that put LLMs to practical use: monitoring workflows, turning documents into structured output, and wrapping model APIs in clean services.<br><br>| | |<br>|---|---|<br>| 🏢 **Experience** | Software Development & Test Intern at **Nokia Solutions and Networks**, Chennai (Sep–Oct 2026) |<br>| 🏆 **Recognition** | **Runner-up**, 6-Hour GenAI & Agentic Intelligence Hackathon (Agent OPS) |<br>| 🎯 **Looking for** | Software Engineering · Backend · Applied AI/ML internships |<br>| 🧰 **Core stack** | Python · FastAPI · Flask · LangGraph · Gemini API · RAG |<br><br>**At Nokia** I built a RAG troubleshooting chatbot for technicians: PDF ingestion (pdfplumber, PyMuPDF), embeddings with Sentence Transformers stored in ChromaDB, and hybrid retrieval combining dense search with BM25 via Reciprocal Rank Fusion, running on a locally hosted Mistral 7B through Ollama.<br><br>---<br><br>## 🚀 Featured Projects<br><br><table><br><tr><br><td width="50%" valign="top"><br><br>### 🛰️ [Agent OPS](https://github.com/lokeshamarthaluri/Agent-ops)<br>**AI-assisted monitoring and failure diagnosis for n8n workflows.**<br><br>- Detects node-level failures via the n8n REST API<br>- LangGraph + Groq pipeline diagnoses what went wrong<br>- Sends diagnostic details as Telegram alerts<br>- FastAPI backend with a dashboard<br><br>`Python` `FastAPI` `LangGraph` `LangChain-Groq` `n8n` `Telegram Bot API` `Pydantic`<br><br>🏆 *Hackathon runner-up*<br><br></td><br><td width="50%" valign="top"><br><br>### 📓 [NoteVista AI](https://github.com/lokeshamarthaluri/Notevista-ai)<br>**AI knowledge workspace inspired by NotebookLM.**<br><br>- Sources from PDFs, web pages and YouTube transcripts<br>- Source-based conversation with Gemini<br>- Generates slide decks, mind maps and reports<br><br>`Python` `Flask` `Google Gen AI SDK` `PyPDF2` `BeautifulSoup` `python-pptx`<br><br></td><br></tr><br><tr><br><td width="50%" valign="top"><br><br>### 📄 [ATS Prototype](https://github.com/lokeshamarthaluri/ATS)<br>**Early-stage Flask applicant tracking prototype.**<br><br>- `POST /chat` endpoint backed by Gemini 2.5 Flash<br>- PDF text extraction helper (PyPDF2)<br>- API key loaded from environment variables<br>- *Roadmap: resume scoring, keyword matching, ranking*<br><br>`Python` `Flask` `Google Gen AI SDK` `PyPDF2` `python-dotenv`<br><br></td><br><td width="50%" valign="top"><br><br>### 🎨 [SaaS Landing Page](https://github.com/lokeshamarthaluri/Saas_landing_page)<br>**Frontend landing page project.**<br><br>`React` `Vite` `TypeScript`<br><br></td><br></tr><br></table><br><br>---<br><br>## 🛠️ Tech Stack<br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)<br>![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)<br>![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)<br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)<br><br>![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)<br>![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)<br>![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)<br>![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)<br><br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)<br>![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)<br>![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)<br>![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)<br><br>**AI / Retrieval:** Gemini API · LangGraph · LangChain · Groq · RAG · ChromaDB · Sentence Transformers · BM25 · Ollama<br>**Libraries:** NumPy · Pandas · Scikit-learn · Matplotlib · NLTK<br>**Tools:** GitHub · VS Code · Postman<br><br>---<br><br>## 📊 GitHub Activity<br><br><div align="center"><br><br><img height="165" src="https://github-readme-stats.vercel.app/api?username=lokeshamarthaluri&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" /><br><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshamarthaluri&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" /><br><br></div><br><br>---<br><br>## 🌱 Currently Learning<br><br>*Learning goals, separate from my project experience:*<br><br>- Data structures and algorithms in **Java**<br>- Backend engineering and system design fundamentals<br>- Applied AI and agentic workflows<br>- Software engineering best practices<br><br>---<br><br>## 📫 Let's Connect<br><br>I'm actively looking for internships. The fastest way to reach me is LinkedIn:<br><br>[![LinkedIn](https://img.shields.io/badge/LinkedIn-lokesh--amarthaluri-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/lokesh-amarthaluri-388419310)<br>[![GitHub](https://img.shields.io/badge/GitHub-lokeshamarthaluri-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lokeshamarthaluri)<br><br><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" alt="footer" />
 
-**B.Tech 3rd Year · CSE (Artificial Intelligence and Data Science) · Vishnu Institute of Technology**
 
-I build practical software projects around applied AI, workflow automation, and backend development. I enjoy taking an idea from a small prototype to a working application, understanding the systems behind it, and improving it through hands-on development.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lokesh__reddy__546) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lokesh-amarthaluri-388419310) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lokeshamarthaluri@gmail.com) 
 
-- Focus areas: Applied AI, AI agents, Python development, backend engineering, and automation
-- Currently strengthening: Java DSA, software engineering fundamentals, and practical AI application development
-- Open to: Software Engineering Internships · AI/ML Internships · Backend Development Internships
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Lokesh Amarthaluri&theme=catppuccin_mocha&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Lokesh Amarthaluri&theme=catppuccin_mocha&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Lokesh Amarthaluri&theme=catppuccin_mocha&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## Featured projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| [Agent-Ops](https://github.com/lokeshamarthaluri/Agent-ops) | Monitors n8n workflow executions, uses a LangGraph/Groq diagnosis agent for failures, and sends Telegram alerts. Includes a FastAPI dashboard. | Python, FastAPI, LangGraph, Groq, n8n, Telegram |
-| [NoteVista AI](https://github.com/lokeshamarthaluri/Notevista-ai) | A source-based workspace for PDFs, web pages, and YouTube transcripts, with chat and tools for generating slides, mind maps, and reports. | Python, Flask, Google Gen AI, PyPDF2, python-pptx |
-| [ATS Prototype](https://github.com/lokeshamarthaluri/ATS) | An early Flask/Gemini prototype with a chat endpoint and a PDF text-extraction helper. | Python, Flask, Google Gen AI, PyPDF2 |
-| [SaaS Landing Page](https://github.com/lokeshamarthaluri/Saas_landing_page) | Front-end project exploring a clean SaaS product landing-page experience. | JavaScript, React, Vite |
-
-## Technical toolkit
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frameworks and tools used in my projects**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Areas I work on**
-
-Applied AI · LLM-powered applications · Workflow automation · REST APIs · PDF and web content processing · Data Structures and Algorithms
-
-## What I am learning
-
-- Java DSA and problem-solving
-- Backend development and API design
-- Reliable AI applications and agent workflows
-- Writing clearer documentation and maintainable code
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lokesh-amarthaluri-388419310)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lokeshamarthaluri)
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Lokesh Amarthaluri&icon=0&color=0)](https://visitcount.itsvg.in)
 
-*Thanks for visiting. Feel free to explore the repositories and open an issue if you have feedback.*
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
