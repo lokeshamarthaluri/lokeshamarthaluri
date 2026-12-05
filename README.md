@@ -1,10 +1,14 @@
-Lokesh Amarthaluri
+# Lokesh Amarthaluri
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=200&section=header&text=Lokesh%20Amarthaluri&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20%7C%20Applied%20AI%2FML%20%7C%20Backend&descAlignY=60&descSize=16" width="100%" alt="Profile banner"/>
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI-powered+backend+systems;Python+%7C+FastAPI+%7C+Flask+%7C+LangGraph;Exploring+RAG+and+Agentic+AI;Open+to+Software+Engineering+Internships" alt="Typing animation"/>
-</p><p align="center">
+</p>
+
+<p align="center">
   <a href="https://linkedin.com/in/lokesh-amarthaluri-388419310">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -14,9 +18,11 @@ Lokesh Amarthaluri
   <a href="mailto:lokeshamarthaluri@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-</p>---
+</p>
 
-About Me
+---
+
+## 👋 About Me
 
 I'm a third-year B.Tech student specializing in Computer Science and Engineering (AI & Data Science) at Vishnu Institute of Technology, Bhimavaram.
 
@@ -30,83 +36,86 @@ I build Python-based backend applications and AI-powered systems, focusing on LL
 
 ---
 
-Experience
+## 💼 Experience
 
-Software Development & Test Intern | Nokia Solutions and Networks
+### Software Development & Test Intern | Nokia Solutions and Networks
 
-Chennai | September 2026 – October 2026
+**Chennai | September 2026 – October 2026**
 
 Worked on a RAG-based troubleshooting chatbot to help technicians retrieve relevant information from technical documentation.
 
-Key Contributions
-
+**Key Contributions**
 - Built PDF ingestion pipelines using PyMuPDF and pdfplumber.
 - Generated semantic embeddings using Sentence Transformers.
 - Implemented vector storage and retrieval using ChromaDB.
 - Combined dense retrieval with BM25 using Reciprocal Rank Fusion (RRF).
 - Integrated a locally hosted Mistral 7B model through Ollama.
 
-Technologies: Python · RAG · ChromaDB · Sentence Transformers · BM25 · Ollama
+**Technologies:** Python · RAG · ChromaDB · Sentence Transformers · BM25 · Ollama
 
 ---
 
-Featured Projects
+## 🚀 Featured Projects
 
-🛰️ Agent OPS
-
-AI-Assisted Workflow Monitoring and Failure Diagnosis
+### 🛰️ Agent OPS
+**AI-Assisted Workflow Monitoring and Failure Diagnosis**
 
 <a href="https://github.com/lokeshamarthaluri/Agent-ops">
   <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Agent OPS repository"/>
-</a>- Detects node-level failures through the n8n REST API.
+</a>
+
+- Detects node-level failures through the n8n REST API.
 - Uses LangGraph to orchestrate AI-powered diagnosis.
 - Integrates Groq models for failure analysis.
 - Sends diagnostic alerts through Telegram.
 - Provides a FastAPI backend and dashboard.
 
-Stack: Python · FastAPI · LangGraph · Groq · n8n · Telegram API
+**Stack:** Python · FastAPI · LangGraph · Groq · n8n · Telegram API
 
-🏆 Hackathon Achievement: Runner-up – GenAI & Agentic Intelligence Hackathon.
+🏆 **Hackathon Achievement:** Runner-up – GenAI & Agentic Intelligence Hackathon.
 
-📓 NoteVista AI
-
-AI-Powered Knowledge and Research Workspace
+### 📓 NoteVista AI
+**AI-Powered Knowledge and Research Workspace**
 
 <a href="https://github.com/lokeshamarthaluri/Notevista-ai">
   <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="NoteVista repository"/>
-</a>- Supports PDFs, web pages, and YouTube transcripts.
+</a>
+
+- Supports PDFs, web pages, and YouTube transcripts.
 - Enables source-based conversations using Gemini.
 - Generates slide decks, mind maps, and reports.
 - Converts information from multiple sources into structured insights.
 
-Stack: Python · Flask · Google Gen AI SDK · PyPDF2 · BeautifulSoup · python-pptx
+**Stack:** Python · Flask · Google Gen AI SDK · PyPDF2 · BeautifulSoup · python-pptx
 
-📄 ATS Prototype
-
-AI-Assisted Applicant Tracking System
+### 📄 ATS Prototype
+**AI-Assisted Applicant Tracking System**
 
 <a href="https://github.com/lokeshamarthaluri/ATS">
   <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="ATS repository"/>
-</a>- Built a Flask "/chat" endpoint powered by Gemini 2.5 Flash.
+</a>
+
+- Built a Flask `/chat` endpoint powered by Gemini 2.5 Flash.
 - Implemented PDF text extraction.
 - Configured environment-based API key management.
 - Future scope includes resume scoring, keyword matching, and candidate ranking.
 
-Stack: Python · Flask · Gemini API · PyPDF2 · python-dotenv
+**Stack:** Python · Flask · Gemini API · PyPDF2 · python-dotenv
 
-🎨 SaaS Landing Page
-
-Modern Frontend Application
+### 🎨 SaaS Landing Page
+**Modern Frontend Application**
 
 <a href="https://github.com/lokeshamarthaluri/Saas_landing_page">
   <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="SaaS repository"/>
-</a>Stack: React · TypeScript · Vite
+</a>
+
+**Stack:** React · TypeScript · Vite
 
 ---
 
-Technical Skills
+## 🛠️ Technical Skills
 
-Languages
+**Languages**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
@@ -114,23 +123,29 @@ Languages
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-</p>Backend and Frameworks
+</p>
+
+**Backend and Frameworks**
 
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-</p>AI / Machine Learning
+</p>
+
+**AI / Machine Learning**
 
 <p>
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain"/>
   <img src="https://img.shields.io/badge/LangGraph-1F6FEB?style=flat-square" alt="LangGraph"/>
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/>
-</p>"RAG" · "LLMs" · "ChromaDB" · "Sentence Transformers" · "BM25" · "Ollama"
+</p>
 
-Databases and Tools
+RAG · LLMs · ChromaDB · Sentence Transformers · BM25 · Ollama
+
+**Databases and Tools**
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
@@ -138,17 +153,25 @@ Databases and Tools
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
-</p>---
+</p>
 
-📊 GitHub Statistics
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=lokeshamarthaluri&theme=tokyonight&hide_border=true" width="80%" alt="GitHub Streak"/>
-</p><p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshamarthaluri&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
 </p>
 
-Currently Learning
+### 📈 GitHub Contribution Activity
+
+<p align="center">
+  <img src="./assets/activity-graph.svg" width="100%" alt="GitHub Contribution Activity Graph"/>
+</p>
+
+---
+
+## 🌱 Currently Learning
 
 - Data Structures and Algorithms using Java
 - Backend Engineering and System Design
@@ -158,7 +181,7 @@ Currently Learning
 
 ---
 
-Let's Connect
+## 🤝 Let's Connect
 
 I'm interested in collaborating on backend development, AI-powered applications, and meaningful software projects.
 
@@ -172,10 +195,16 @@ I'm interested in collaborating on backend development, AI-powered applications,
   <a href="https://github.com/lokeshamarthaluri">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=lokeshamarthaluri&label=Profile%20Views&color=1F6FEB&style=flat" alt="Profile views"/>
-</p><p align="center">
+</p>
+
+<p align="center">
   <i>Building. Learning. Improving.</i>
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=100&section=footer" width="100%" alt="Footer banner"/>
 </p>
