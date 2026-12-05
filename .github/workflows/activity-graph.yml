@@ -36,7 +36,7 @@ jobs:
 
       - name: Generate contribution graph
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: lokeshamarthaluri
         run: python scripts/generate_activity_graph.py
 
