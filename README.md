@@ -140,14 +140,13 @@ Databases and Tools
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
 </p>---
 
-GitHub Statistics
+📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lokeshamarthaluri&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokeshamarthaluri&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <img src="https://streak-stats.demolab.com?user=lokeshamarthaluri&theme=tokyonight&hide_border=true" width="80%" alt="GitHub Streak"/>
 </p><p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=lokeshamarthaluri&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</p>---
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lokeshamarthaluri&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
+</p>
 
 Currently Learning
 
